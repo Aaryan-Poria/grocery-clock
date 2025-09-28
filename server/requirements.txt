@@ -1,0 +1,6 @@
+google-generativeai
+pillow
+Flask
+flask-cors
+Werkzeug
+Gunicorn

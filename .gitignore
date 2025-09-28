@@ -1,0 +1,8 @@
+.env
+client/node_modules
+client/dist
+server/__pycache__
+venv
+env
+.DS_Store
+
